@@ -1,0 +1,38 @@
+{
+  "name": "VivaEuropa - Твой путь в Европу без лишних забот",
+  "short_name": "VivaEuropa",
+  "description": "Получение ВНЖ в Испании и оформление шенгенских виз. Полная оплата только после одобрения ВНЖ.",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-256x256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#0D0F14",
+  "background_color": "#0D0F14",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "ru"
+}

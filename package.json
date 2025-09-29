@@ -1,0 +1,23 @@
+{
+  "name": "vivaeuropa-website",
+  "version": "1.0.0",
+  "description": "VivaEuropa - Твой путь в Европу без лишних забот",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve -s . -l 3000",
+    "build": "echo 'Static site - no build needed'",
+    "start": "serve -s . -l 3000"
+  },
+  "keywords": [
+    "vnzh",
+    "spain",
+    "visa",
+    "europe",
+    "immigration"
+  ],
+  "author": "VivaEuropa",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
